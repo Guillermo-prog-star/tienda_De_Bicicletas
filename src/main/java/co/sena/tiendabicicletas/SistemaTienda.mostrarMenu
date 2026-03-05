@@ -1,0 +1,7 @@
+System.out.println("10. Reporte del día (hoy)");
+System.out.println("11. Reporte por fecha (YYYY-MM-DD)");
+System.out.println("12. Reporte por tipo de bicicleta");
+System.out.println("13. Top bicicleta más vendida");
+System.out.println("14. Top cliente (más compra en $)");
+System.out.println("15. Guardar datos (archivo)");
+System.out.println("16. Cargar datos (archivo)");

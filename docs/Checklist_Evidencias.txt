@@ -1,0 +1,11 @@
+Evidencias sugeridas (para carpeta docs/ o anexos):
+- EVID-01: Menú principal visible.
+- EVID-02: Registro bicicleta OK.
+- EVID-03: Listado bicicletas.
+- EVID-04: Registro cliente OK.
+- EVID-05: Listado clientes.
+- EVID-06: Venta OK (total y descuento inventario).
+- EVID-07: Bloqueo venta por inventario insuficiente.
+- EVID-08: Bloqueo venta por cliente inexistente.
+- EVID-09: Ejecución SQL (tablas creadas).
+- EVID-10: Consultas SELECT/INSERT/UPDATE/DELETE ejecutadas.

@@ -1,0 +1,35 @@
+erDiagram
+  CLIENTE ||--o{ VENTA : realiza
+  VENTA ||--o{ VENTA_DETALLE : incluye
+  BICICLETA ||--o{ VENTA_DETALLE : se_vende
+
+  CLIENTE {
+    string documento PK
+    string nombre
+    string telefono
+  }
+
+  BICICLETA {
+    string codigo PK
+    string marca
+    string modelo
+    string tipo
+    double precio
+    int inventario
+  }
+
+  VENTA {
+    int id PK
+    datetime fecha
+    double total
+    string documento_cliente FK
+  }
+
+  VENTA_DETALLE {
+    int id PK
+    int venta_id FK
+    string bicicleta_codigo FK
+    int cantidad
+    double precio_unitario
+    double subtotal
+  }
